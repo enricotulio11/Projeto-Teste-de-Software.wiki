@@ -1,5 +1,5 @@
-* HdU01 - Como Responsável familiar, eu quero cadastrar perfis de dependentes idosos, para que eu possa centralizar a gestão da saúde de diferentes parentes em uma única conta.Organização Centralizada
-* HdU02 - Como usuário do sistema, eu quero acessar minha conta através de um PIN de segurança, para que minhas informações médicas e de familiares fiquem protegidas.  Valor : Privacidade e Segurança
-* HdU03 - Como pessoa idosa, eu quero visualizar um calendário com elementos grandes e ferramentas de ampliação, para que eu consiga identificar minhas consultas sem depender de ajuda externa.  Valor : Autonomia e Acessibilidade
-* HdU04 - Como familiar cuidador, eu quero preencher um formulário simples com local e especialidade da consulta, para que eu não esqueça detalhes importantes do atendimento médico.  Valor : Redução de Esquecimento
-* HdU05 - Como usuário, eu quero visualizar os detalhes de um agendamento e ter a opção de desmarcá-lo, para que meu calendário reflita fielmente os compromissos confirmados.  Valor : Gestão de Agenda
+* HdU01 - Como Responsável familiar, eu quero cadastrar perfis de dependentes idosos, para que eu possa centralizar a gestão da saúde de diferentes parentes em uma única conta. Valor de Negócio : Organização Centralizada
+* HdU02 - Como usuário do sistema, eu quero acessar minha conta através de um PIN de segurança, para que minhas informações médicas e de familiares fiquem protegidas.  Valor de Negócio: Privacidade e Segurança
+* HdU03 - Como pessoa idosa, eu quero visualizar um calendário com elementos grandes e ferramentas de ampliação, para que eu consiga identificar minhas consultas sem depender de ajuda externa.  Valor de Negócio: Autonomia e Acessibilidade
+* HdU04 - Como familiar cuidador, eu quero preencher um formulário simples com local e especialidade da consulta, para que eu não esqueça detalhes importantes do atendimento médico.  Valor de Negócio: Redução de Esquecimento
+* HdU05 - Como usuário, eu quero visualizar os detalhes de um agendamento e ter a opção de desmarcá-lo, para que meu calendário reflita fielmente os compromissos confirmados.  Valor de Negócio : Gestão de Agenda
