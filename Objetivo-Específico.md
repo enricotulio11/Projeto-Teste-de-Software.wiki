@@ -1,1 +1,2 @@
-.......
+Ser intuitivo e promover uma fácil usabilidade, permitindo adicionar todas as informações pertinentes às consultas por meio de um formulário.
+Garantir a acessibilidade por meio de ferramentas de ampliação para que seja mais fácil a visualização das informações apresentadas pelo software.
