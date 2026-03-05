@@ -3,16 +3,16 @@ Descrição: O sistema deve permitir que seja cadastrado além do usuário princ
 Classificação: Funcional
 Referência: RdN01; HdU01
 Critérios de aceite GHERKIN: 
-A) Cenário: Cadastrar um dependente com sucesso
-   Dado que já criei meu usuário principal (responsável)
-   Quando eu seleciono adicionar e preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
-   E clico em "Salvar Perfil"
-   Então o perfil de "fulano" deve aparecer na lista de seleção de pacientes.
-B) Cenário: Cadastrar um dependente com falha
-   Dado que já criei meu usuário principal (responsável)
-   Quando eu seleciono adicionar e não preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
-   E clico em "Salvar Perfil"
-   Então o perfil de "fulano" não deve aparecer na lista de seleção de pacientes, bem como também receber um feedback do erro
+* A) Cenário: Cadastrar um dependente com sucesso
+*    Dado que já criei meu usuário principal (responsável)
+*    Quando eu seleciono adicionar e preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
+*    E clico em "Salvar Perfil"
+*    Então o perfil de "fulano" deve aparecer na lista de seleção de pacientes.
+* B) Cenário: Cadastrar um dependente com falha
+*    Dado que já criei meu usuário principal (responsável)
+*    Quando eu seleciono adicionar e não preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
+*    E clico em "Salvar Perfil"
+*    Então o perfil de "fulano" não deve aparecer na lista de seleção de pacientes, bem como também receber um feedback do erro
 
 ***
 RF02 - Segurança e autenticação
@@ -20,16 +20,16 @@ Descrição: O sistema deve solicitar no login além do CPF e senha da conta, ta
 Classificação: Funcional
 Referência: RdN03; HdU02
 Critérios de aceite GHERKIN: 
-A) Cenário: Acessar conta com sucesso
-   Dado que já possuo conta cadastrada
-   Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) corretamente
-   E clico em "Acessar"
-   Então o devo ser redirecionado para tela principal da aplicação
-B) Cenário: Acessar conta com falha
-   Dado que já possuo conta cadastrada
-   Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) incorretamente ou deixo de preencher qualquer um deles
-   E clico em "Acessar"
-   Então o devo ser impedido de aceder o sistema e receber um alerta com a mensagem de "Usuário, Senha ou PIN incorretos"
+* A) Cenário: Acessar conta com sucesso
+*    Dado que já possuo conta cadastrada
+*    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) corretamente
+*    E clico em "Acessar"
+*    Então o devo ser redirecionado para tela principal da aplicação
+* B) Cenário: Acessar conta com falha
+*    Dado que já possuo conta cadastrada
+*    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) incorretamente ou deixo de preencher qualquer um deles
+*    E clico em "Acessar"
+*    Então o devo ser impedido de aceder o sistema e receber um alerta com a mensagem de "Usuário, Senha ou PIN incorretos"
 
 ***
 RF03 - Calendário e main page
@@ -37,16 +37,16 @@ Descrição: O sistema apresentará a tela principal, a qual corresponde a inter
 Classificação: Funcional
 Referência: RdN05; HdU03
 Critérios de aceite GHERKIN: 
-A) Cenário: Visualizar o calendário e dias específicos sem nada marcado
-   Dado que já passei pela autenticação e/ou criação de conta
-   Quando sou redirecionado para a tela principal posso navegar pelo calendário apresentado e selecionar uma data
-   E ao clicar em uma determinada data
-   Então será aberto um formulário para cadastro de uma consulta para aquele dia
-B) Cenário: Visualizar o calendário e dias específicos com algo marcado
-   Dado que já passei pela autenticação e/ou criação de conta
-   Quando sou redirecionado posso navegar pelo calendário apresentado e selecionar uma data demarcada por cor diferente
-   E ao clicar nesta data demarcada
-   Então será apresentada as informações que foram adicionadas àquela data
+* A) Cenário: Visualizar o calendário e dias específicos sem nada marcado
+*    Dado que já passei pela autenticação e/ou criação de conta
+*    Quando sou redirecionado para a tela principal posso navegar pelo calendário apresentado e selecionar uma data
+*    E ao clicar em uma determinada data
+*    Então será aberto um formulário para cadastro de uma consulta para aquele dia
+* B) Cenário: Visualizar o calendário e dias específicos com algo marcado
+*    Dado que já passei pela autenticação e/ou criação de conta
+*    Quando sou redirecionado posso navegar pelo calendário apresentado e selecionar uma data demarcada por cor diferente
+*    E ao clicar nesta data demarcada
+*    Então será apresentada as informações que foram adicionadas àquela data
 
 ***
 RF04 - Ferramenta de Zoom
@@ -54,16 +54,16 @@ Descrição: O sistema apresentará na tela principal no canto inferior direito 
 Classificação: Funcional
 Referência: RdN05; HdU03
 Critérios de aceite GHERKIN: 
-A) Cenário: Selecionar o ícone da lupa
-   Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navega pela interface
-   Quando aproximo o mouse deste, ele muda visualmente
-   E ao clicar no ícone
-   Então surgirá uma pequena interface com os ícones + e - para respectivamente aumentar e reduzir o zoom aplicado na tela
-B) Cenário: Desselecionar o ícone da lupa
-   Dado que estou com o ícone da lupa pressionado
-   Quando novamente me aproximo o mouse deste, ele muda visualmente
-   E ao clicar no ícone
-   Então a pequena interface com os ícones + e - desaparecerá
+* A) Cenário: Selecionar o ícone da lupa
+*    Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navega pela interface
+*    Quando aproximo o mouse deste, ele muda visualmente
+*    E ao clicar no ícone
+*    Então surgirá uma pequena interface com os ícones + e - para respectivamente aumentar e reduzir o zoom aplicado na tela
+* B) Cenário: Desselecionar o ícone da lupa
+*    Dado que estou com o ícone da lupa pressionado
+*    Quando novamente me aproximo o mouse deste, ele muda visualmente
+*    E ao clicar no ícone
+*    Então a pequena interface com os ícones + e - desaparecerá
 
 ***
 RF05 - Formulário de agendamento de consulta
@@ -71,16 +71,16 @@ Descrição: O software apresentará ao usuário um formulário que solicitará 
 Classificação: Funcional
 Referência: RdN04, RdN08; HdU04
 Critérios de aceite GHERKIN: 
-A) Cenário: Clicar em uma data sem marcação do sistema
-   Dado que estou navegando na interface de calendário e encontro a data para a qual desejo marcar minha consulta
-   Quando seleciono a data será apresentado um formulário solicitando a seleção de: paciente, local, especialidade e data
-   E ao clicar "Marcar consulta"
-   Então o formulário ficará oculto e será retornada uma mensagem de sucesso no cadastro de determinada consulta
-B) Cenário: Clicar em uma data com marcação do sistema
-   Dado que finalizei o formulário, mas notei que alguma das informações estava incorreta
-   Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
-   E ao clicar "Editar consulta"
-   Então o formulário terá as informações apagadas e se reiniciará o processo de preenchimento do mesmo
+* A) Cenário: Clicar em uma data sem marcação do sistema
+*    Dado que estou navegando na interface de calendário e encontro a data para a qual desejo marcar minha consulta
+*    Quando seleciono a data será apresentado um formulário solicitando a seleção de: paciente, local, especialidade e data
+*    E ao clicar "Marcar consulta"
+*    Então o formulário ficará oculto e será retornada uma mensagem de sucesso no cadastro de determinada consulta
+* B) Cenário: Clicar em uma data com marcação do sistema
+*    Dado que finalizei o formulário, mas notei que alguma das informações estava incorreta
+*    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
+*    E ao clicar "Editar consulta"
+*    Então o formulário terá as informações apagadas e se reiniciará o processo de preenchimento do mesmo
 
 ***
 RF06 - Visualizar e desmarcar consulta marcada
@@ -88,9 +88,9 @@ Descrição: O software demarcará com tonalidade diferente do padrão as datas 
 Classificação: Funcional
 Referência: RdN07; HdU05
 Critérios de aceite GHERKIN: 
-A) Cenário: Clicar em uma data com marcação do sistema
-   Dado que preciso desmarcar uma consulta por motivos de força maior
-   Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
-   E ao clicar "Desmarcar Consulta"
-   Então as informações daquela data serão apagadas e a demarcação da determinada data voltará ao padrão
+* A) Cenário: Clicar em uma data com marcação do sistema
+*    Dado que preciso desmarcar uma consulta por motivos de força maior
+*    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
+*    E ao clicar "Desmarcar Consulta"
+*    Então as informações daquela data serão apagadas e a demarcação da determinada data voltará ao padrão
 
