@@ -1,8 +1,8 @@
 RF01 - Gestão de Perfis 
-Descrição: O sistema deve permitir que seja cadastrado além do usuário principal (responsável) também sejam cadastrados seus dependentes.
-Classificação: Funcional
-Referência: RdN01; HdU01
-Critérios de aceite GHERKIN: 
+* Descrição: O sistema deve permitir que seja cadastrado além do usuário principal (responsável) também sejam cadastrados seus dependentes.
+* Classificação: Funcional
+* Referência: RdN01; HdU01
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Cadastrar um dependente com sucesso
 *    Dado que já criei meu usuário principal (responsável)
 *    Quando eu seleciono adicionar e preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
@@ -16,10 +16,10 @@ Critérios de aceite GHERKIN:
 
 ***
 RF02 - Segurança e autenticação
-Descrição: O sistema deve solicitar no login além do CPF e senha da conta, também o seu PIN.
-Classificação: Funcional
-Referência: RdN03; HdU02
-Critérios de aceite GHERKIN: 
+* Descrição: O sistema deve solicitar no login além do CPF e senha da conta, também o seu PIN.
+* Classificação: Funcional
+* Referência: RdN03; HdU02
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Acessar conta com sucesso
 *    Dado que já possuo conta cadastrada
 *    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) corretamente
@@ -33,10 +33,10 @@ Critérios de aceite GHERKIN:
 
 ***
 RF03 - Calendário e main page
-Descrição: O sistema apresentará a tela principal, a qual corresponde a interface de calendário no espaço disponível
-Classificação: Funcional
-Referência: RdN05; HdU03
-Critérios de aceite GHERKIN: 
+* Descrição: O sistema apresentará a tela principal, a qual corresponde a interface de calendário no espaço disponível
+* Classificação: Funcional
+* Referência: RdN05; HdU03
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Visualizar o calendário e dias específicos sem nada marcado
 *    Dado que já passei pela autenticação e/ou criação de conta
 *    Quando sou redirecionado para a tela principal posso navegar pelo calendário apresentado e selecionar uma data
@@ -50,10 +50,10 @@ Critérios de aceite GHERKIN:
 
 ***
 RF04 - Ferramenta de Zoom
-Descrição: O sistema apresentará na tela principal no canto inferior direito ao do calendário o ícone de uma lupa que ao ser selecionada fornecerá uma interface com + para aumento de "zoom" e - para redução de "zoom"
-Classificação: Funcional
-Referência: RdN05; HdU03
-Critérios de aceite GHERKIN: 
+* Descrição: O sistema apresentará na tela principal no canto inferior direito ao do calendário o ícone de uma lupa que ao ser selecionada fornecerá uma interface com + para aumento de "zoom" e - para redução de "zoom"
+* Classificação: Funcional
+* Referência: RdN05; HdU03
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Selecionar o ícone da lupa
 *    Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navega pela interface
 *    Quando aproximo o mouse deste, ele muda visualmente
@@ -67,10 +67,10 @@ Critérios de aceite GHERKIN:
 
 ***
 RF05 - Formulário de agendamento de consulta
-Descrição: O software apresentará ao usuário um formulário que solicitará a seleção de paciente (responsável ou dependentes), local (limitado a cidades), especialidade médica (ortopedia, odontologia e etc) e horário de início previsto (delimitado por horas - 00:00 a 23:00)
-Classificação: Funcional
-Referência: RdN04, RdN08; HdU04
-Critérios de aceite GHERKIN: 
+* Descrição: O software apresentará ao usuário um formulário que solicitará a seleção de paciente (responsável ou dependentes), local (limitado a cidades), especialidade médica (ortopedia, odontologia e etc) e horário de início previsto (delimitado por horas - 00:00 a 23:00)
+* Classificação: Funcional
+* Referência: RdN04, RdN08; HdU04
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Clicar em uma data sem marcação do sistema
 *    Dado que estou navegando na interface de calendário e encontro a data para a qual desejo marcar minha consulta
 *    Quando seleciono a data será apresentado um formulário solicitando a seleção de: paciente, local, especialidade e data
@@ -84,10 +84,10 @@ Critérios de aceite GHERKIN:
 
 ***
 RF06 - Visualizar e desmarcar consulta marcada
-Descrição: O software demarcará com tonalidade diferente do padrão as datas para as quais já existem consultas marcadas e ao selecionar nestas, serão apresentadas as informações para a mesma, além dos seguintes botões "Editar Consulta" e "Desmarcar Consulta"
-Classificação: Funcional
-Referência: RdN07; HdU05
-Critérios de aceite GHERKIN: 
+* Descrição: O software demarcará com tonalidade diferente do padrão as datas para as quais já existem consultas marcadas e ao selecionar nestas, serão apresentadas as informações para a mesma, além dos seguintes botões "Editar Consulta" e "Desmarcar Consulta"
+* Classificação: Funcional
+* Referência: RdN07; HdU05
+* Critérios de aceite GHERKIN: 
 * A) Cenário: Clicar em uma data com marcação do sistema
 *    Dado que preciso desmarcar uma consulta por motivos de força maior
 *    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
