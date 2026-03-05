@@ -3,12 +3,12 @@ RF01 - Gestão de Perfis
 * Classificação: Funcional
 * Referência: RdN01; HdU01
 * *  Critérios de aceite GHERKIN: 
-* *A) Cenário: Cadastrar um dependente com sucesso
+* * A) Cenário: Cadastrar um dependente com sucesso
 * *   Dado que já criei meu usuário principal (responsável)
 * *   Quando eu seleciono adicionar e preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
 * *   E clico em "Salvar Perfil"
 * *   Então o perfil de "fulano" deve aparecer na lista de seleção de pacientes.
-* *B) Cenário: Cadastrar um dependente com falha
+* * B) Cenário: Cadastrar um dependente com falha
 * *   Dado que já criei meu usuário principal (responsável)
 * *   Quando eu seleciono adicionar e não preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
 * *   E clico em "Salvar Perfil"
