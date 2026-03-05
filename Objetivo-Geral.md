@@ -1,1 +1,1 @@
-* Auxiliar as pessoas idosas e suas famílias na realização da marcação e acompanhamento de consultas por meio de um **software agenda** que permite a adição de informações nas datas do calendário.
+* Auxiliar as pessoas idosas e suas famílias quanto a ogranização, marcação e acompanhamento de consultas médicas por meio de um **software** intuitivo de interface baseada em calendário para então permitir a adição de informações nas datas do calendário.
