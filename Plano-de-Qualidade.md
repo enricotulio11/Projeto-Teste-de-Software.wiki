@@ -1,5 +1,6 @@
 1) Atributos de qualidade relevantes
-*** > > Atributo        - > > Justificativa**
+
+* *** > > Atributo        - > > Justificativa**
 
 * Adequação Funcional - Esperamos que nosso software atenda as necessidades pelas quais ele foi planejado a solucionar (visualizar, agendar e marcar);
 * Capacidade de interação (com foco nos sub-atributos: inclusão, facilidade de aprendizado e operabilidade) - O sistema contará com diversas ferramentas que visam tornar o seu uso mais simplificado e dinâmico para atender qualquer pessoa independente de sua capacidade técnica;
