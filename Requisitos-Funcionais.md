@@ -10,7 +10,7 @@ RF01 - Gestão de Perfis
 * *   Então o perfil de "fulano" deve aparecer na lista de seleção de pacientes.
 * * B) Cenário: Cadastrar um dependente com falha
 * *   Dado que já criei meu usuário principal (responsável)
-* *   Quando eu seleciono adicionar e não preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
+* *   Quando eu seleciono adicionar e não preencho algum dos espaços obrigatórios como : nome (apenas com letras) e CPF (válido) para o dependente
 * *   E clico em "Salvar Perfil"
 * *   Então o perfil de "fulano" não deve aparecer na lista de seleção de pacientes, bem como também receber um feedback do erro
 
@@ -29,7 +29,7 @@ RF02 - Segurança e autenticação
 * *    Dado que já possuo conta cadastrada
 * *    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) incorretamente ou deixo de preencher qualquer um deles
 * *    E clico em "Acessar"
-* *    Então o devo ser impedido de aceder o sistema e receber um alerta com a mensagem de "Usuário, Senha ou PIN incorretos"
+* *    Então o devo ser impedido de aceder o sistema e receber um alerta com a mensagem de "CPF, Senha ou PIN incorretos"
 
 ***
 RF03 - Calendário e main page
@@ -55,7 +55,7 @@ RF04 - Ferramenta de Zoom
 * Referência: RdN05; HdU03
 * * Critérios de aceite GHERKIN: 
 * * A) Cenário: Selecionar o ícone da lupa
-* *    Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navega pela interface
+* *    Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navegava pela interface
 * *    Quando aproximo o mouse deste, ele muda visualmente
 * *    E ao clicar no ícone
 * *    Então surgirá uma pequena interface com os ícones + e - para respectivamente aumentar e reduzir o zoom aplicado na tela
@@ -80,7 +80,7 @@ RF05 - Formulário de agendamento de consulta
 * *    Dado que finalizei o formulário, mas notei que alguma das informações estava incorreta
 * *    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
 * *    E ao clicar "Editar consulta"
-* *    Então o formulário terá as informações apagadas e se reiniciará o processo de preenchimento do mesmo
+* *    Então o formulário deve permitir a edição dos campos mantendo os dados previamente inseridos.
 
 ***
 RF06 - Visualizar e desmarcar consulta marcada
@@ -94,3 +94,8 @@ RF06 - Visualizar e desmarcar consulta marcada
 * *    E ao clicar "Desmarcar Consulta"
 * *    Então as informações daquela data serão apagadas e a demarcação da determinada data voltará ao padrão
 
+***
+RNF01 - Acessibilidade
+* Descrição: Será pensado pelo sistema algumas normas básicas de acessibilidade como o uso da padronização (WCAG) para contraste entre o texto e o fundo.
+* Classificação: Não Funcional
+* Referência: RdN05; HdU03
