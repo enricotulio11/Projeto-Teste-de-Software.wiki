@@ -7,7 +7,7 @@
 * Segurança - Diante o atual contexto da sensibilidade de dados, sobretudo, dados sensíveis como os médicos que serão tratatos pelo nosso sistema, faz-se necessário respeitar os padrões indicados pela LGPD, para se garantir o acesso seguro da conta de cada usuário.
 
 2) Metas quantitativas
-
+> Atributo -- Descrição/Quantificação
 * Taxa de Sucesso - Esperamos que por meio da nossa plataforma intuitiva e de simples manuseio **pelo menos 70% dos usuários**, mesmo os dependentes sejam capazes de agendar suas consultas sem a ajuda de um terceiro;
 * Totalidade de informações - Como o usuário não preencherá nada, mas selecionará, é necessário que sejam apresentados **todas as opções possíveis** no formulário;
 * Persistência de dados - As informações cadastradas no calendário de cada usuário devem permanecer cadastradas mesmo que ele saia da aplicação;
