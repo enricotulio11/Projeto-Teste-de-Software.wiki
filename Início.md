@@ -1,1 +1,0 @@
-Este é o nosso projeto, MedAgenda, e ele surge como uma ferramenta intuitiva e de fácil manuseio para pessoas idosas e seus familiares no agendamento e acompanhamento de suas consultas, confira mais informações navegando pelas outras páginas!
