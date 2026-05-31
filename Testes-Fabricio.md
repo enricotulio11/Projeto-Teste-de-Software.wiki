@@ -9,9 +9,9 @@
 ## Evidência de Execução
 - **Arquivo de Execução (Scripts):** `testes_fabricio.robot`
 - **Artefatos Gerados:**
-  - `[log.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/log.html)` (Logs detalhados da execução)
-  - `[report.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/report.html)` (Relatório de alto nível)
-  - `[output.xml](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/output.xml)` (Dados estruturados da execução)
+  - [log.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/log.html) (Logs detalhados da execução)
+  - [report.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/report.html) (Relatório de alto nível)
+  - [output.xml](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Fabricio_Lucas/output.xml) (Dados estruturados da execução)
 
 ---
 
