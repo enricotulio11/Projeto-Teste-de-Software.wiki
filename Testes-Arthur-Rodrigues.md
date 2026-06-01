@@ -7,13 +7,15 @@
 | Requisitos funcionais usados como base dos testes | [Requisitos Funcionais](Requisitos-Funcionais) |
 | Modelo geral de caso de teste | [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste) |
 | Rastreabilidade e monitoramento | [Monitoramento e Rastreabilidade](Monitoramento-Rastreabilidade) |
+| Tabela de decisão e casos derivados de autenticação | [CT-TD-01 - Decisão de autenticação do usuário](CT-TD-01-—-Decisão-de-autenticação-do-usuário) |
+| Tabela de decisão e casos derivados de cadastro de dependente | [CT-TD-03 - Decisão de cadastro do dependente](CT-TD-03-—-Decisão-de-cadastro-do-dependente) |
 
 ## Requisitos cobertos
 
-| Requisito | Descrição resumida | Caso de teste |
-|---|---|---|
-| RF01 - Gestão de Perfis | Cadastro e gerenciamento de dependentes do responsável | T-UI-06 |
-| RF02 - Segurança e autenticação | Proteção de acesso às áreas restritas do sistema | T-UI-05 |
+| Requisito | Descrição resumida | Tabela de decisão / casos derivados | Caso de teste |
+|---|---|---|---|
+| RF01 - Gestão de Perfis | Cadastro e gerenciamento de dependentes do responsável | [CT-TD-03](CT-TD-03-—-Decisão-de-cadastro-do-dependente) | T-UI-06 |
+| RF02 - Segurança e autenticação | Proteção de acesso às áreas restritas do sistema | [CT-TD-01](CT-TD-01-—-Decisão-de-autenticação-do-usuário) | T-UI-05 |
 
 ## Resumo da Execução
 
