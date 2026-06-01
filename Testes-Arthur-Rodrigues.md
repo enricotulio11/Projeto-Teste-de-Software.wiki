@@ -9,9 +9,9 @@
 ## Evidência de Execução
 - **Arquivo de Execução (Scripts):** `testes_arthur_rodrigues.robot`
 - **Artefatos Gerados:**
-  - `[log.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/log.html)` (Logs detalhados da execução)
-  - `[report.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/report.html)` (Relatório de alto nível)
-  - `[output.xml](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/output.xml)` (Dados estruturados da execução)
+  - [log.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/log.html) (Logs detalhados da execução)
+  - [report.html](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/report.html) (Relatório de alto nível)
+  - [output.xml](https://github.com/enricotulio11/Projeto-Teste-de-Software/blob/main/testes/Arthur_Rodrigues/output.xml) (Dados estruturados da execução)
 
 ---
 
