@@ -28,6 +28,17 @@
 - [Arthur Silva](Testes-Arthur-Silva)
 - [Fabricio](Testes-Fabricio)
 
+### Testes de API
+
+- [API 03 - Modelagem](<Modelagem API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
+- [API 03 - Documentação do endpoint](<Documentacao Endpoint API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
+- [API 03 - Implementação no Postman](<Implementacao Postman API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
+- [API 03 - Relatório](<Relatorio API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
+- [API 04 - Modelagem](<Modelagem API 04(Cadastro de dependente com dados válidos) - Arthur Rodrigues>)
+- [API 04 - Documentação do endpoint](<Documentacao Endpoint API 04(Cadastro de dependente com dados válidos) - Arthur Rodrigues>)
+- [API 04 - Implementação no Postman](<Implementacao Postman API 04(Cadastro de dependente com dados válidos) - Arthur Rodrigues>)
+- [API 04 - Relatório](<Relatorio API 04(Cadastro de dependente com dados válidos) - Arthur Rodrigues>)
+
 ### Partição de equivalência
 
 - [CT-PE-01](CT-PE-01-—-Login-com-credenciais-válidas-e-inválidas)
