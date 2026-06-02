@@ -14,7 +14,7 @@
 - [Histórias de usuário](Histórias-de-Usuário)
 - [Modelagem](Modelagem)
 
-## Qualidade e riscos
+## Qualidade e riscos FMEA
 
 - [Plano de qualidade](Plano-de-Qualidade)
 - [Análise de risco](Análise-e-Controle-de-Risco-do-Produto)
