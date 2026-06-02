@@ -30,6 +30,14 @@
 
 ### Testes de API
 
+- [API 01 - Modelagem](<Modelagem API 01 - Fabricio Lucas>)
+- [API 01 - Documentação do endpoint](<Documentacao Endpoint API 01 - Fabricio Lucas>)
+- [API 01 - Implementação no Postman](<Implementacao Postman API 01 - Fabricio Lucas>)
+- [API 01 - Relatório](<Relatorio API 01 - Fabricio Lucas>)
+- [API 02 - Modelagem](<Modelagem API 02 - Fabricio Lucas>)
+- [API 02 - Documentação do endpoint](<Documentacao Endpoint API 02 - Fabricio Lucas>)
+- [API 02 - Implementação no Postman](<Implementacao Postman API 02 - Fabricio Lucas>)
+- [API 02 - Relatório](<Relatorio API 02 - Fabricio Lucas>)
 - [API 03 - Modelagem](<Modelagem API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
 - [API 03 - Documentação do endpoint](<Documentacao Endpoint API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
 - [API 03 - Implementação no Postman](<Implementacao Postman API 03(Acessar dashboard sem autenticação) - Arthur Rodrigues>)
