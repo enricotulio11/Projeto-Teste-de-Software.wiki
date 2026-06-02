@@ -1,101 +1,158 @@
-RF01 - Gestão de Perfis 
-* Descrição: O sistema deve permitir que seja cadastrado além do usuário principal (responsável) também sejam cadastrados seus dependentes.
-* Classificação: Funcional
-* Referência: RdN01; HdU01
-* *  Critérios de aceite GHERKIN: 
-* * A) Cenário: Cadastrar um dependente com sucesso
-* *   Dado que já criei meu usuário principal (responsável)
-* *   Quando eu seleciono adicionar e preencho os espaços nome (apenas com letras) e um CPF (válido) para o dependente
-* *   E clico em "Salvar Perfil"
-* *   Então o perfil de "fulano" deve aparecer na lista de seleção de pacientes.
-* * B) Cenário: Cadastrar um dependente com falha
-* *   Dado que já criei meu usuário principal (responsável)
-* *   Quando eu seleciono adicionar e não preencho algum dos espaços obrigatórios como : nome (apenas com letras) e CPF (válido) para o dependente
-* *   E clico em "Salvar Perfil"
-* *   Então o perfil de "fulano" não deve aparecer na lista de seleção de pacientes, bem como também receber um feedback do erro
+# RF01 - Gestão de Perfis
 
-***
-RF02 - Segurança e autenticação
-* Descrição: O sistema deve solicitar no login além do CPF e senha da conta, também o seu PIN.
-* Classificação: Funcional
-* Referência: RdN03; HdU02
-* * Critérios de aceite GHERKIN: 
-* * A) Cenário: Acessar conta com sucesso
-* *    Dado que já possuo conta cadastrada
-* *    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) corretamente
-* *    E clico em "Acessar"
-* *    Então o devo ser redirecionado para tela principal da aplicação
-* * B) Cenário: Acessar conta com falha
-* *    Dado que já possuo conta cadastrada
-* *    Quando eu preencho os espaços apresentados no login (CPF, senha e PIN) incorretamente ou deixo de preencher qualquer um deles
-* *    E clico em "Acessar"
-* *    Então o devo ser impedido de aceder o sistema e receber um alerta com a mensagem de "CPF, Senha ou PIN incorretos"
+**Descrição:** O sistema deve permitir o cadastro do usuário principal (responsável) e também de seus dependentes.
 
-***
-RF03 - Calendário e main page
-* Descrição: O sistema apresentará a tela principal, a qual corresponde a interface de calendário no espaço disponível
-* Classificação: Funcional
-* Referência: RdN05; HdU03
-* * Critérios de aceite GHERKIN: 
-* * A) Cenário: Visualizar o calendário e dias específicos sem nada marcado
-* *    Dado que já passei pela autenticação e/ou criação de conta
-* *    Quando sou redirecionado para a tela principal posso navegar pelo calendário apresentado e selecionar uma data
-* *    E ao clicar em uma determinada data
-* *    Então será aberto um formulário para cadastro de uma consulta para aquele dia
-* * B) Cenário: Visualizar o calendário e dias específicos com algo marcado
-* *    Dado que já passei pela autenticação e/ou criação de conta
-* *    Quando sou redirecionado posso navegar pelo calendário apresentado e selecionar uma data demarcada por cor diferente
-* *    E ao clicar nesta data demarcada
-* *    Então será apresentada as informações que foram adicionadas àquela data
+**Classificação:** Funcional
 
-***
-RF04 - Ferramenta de Zoom
-* Descrição: O sistema apresentará na tela principal no canto inferior direito ao do calendário o ícone de uma lupa que ao ser selecionada fornecerá uma interface com + para aumento de "zoom" e - para redução de "zoom"
-* Classificação: Funcional
-* Referência: RdN05; HdU03
-* * Critérios de aceite GHERKIN: 
-* * A) Cenário: Selecionar o ícone da lupa
-* *    Dado que me deparei com um ícone de lupa no canto inferior direito enquanto navegava pela interface
-* *    Quando aproximo o mouse deste, ele muda visualmente
-* *    E ao clicar no ícone
-* *    Então surgirá uma pequena interface com os ícones + e - para respectivamente aumentar e reduzir o zoom aplicado na tela
-* * B) Cenário: Desselecionar o ícone da lupa
-* *    Dado que estou com o ícone da lupa pressionado
-* *    Quando novamente me aproximo o mouse deste, ele muda visualmente
-* *    E ao clicar no ícone
-* *    Então a pequena interface com os ícones + e - desaparecerá
+**Referência:** RdN01; HdU01
 
-***
-RF05 - Formulário de agendamento de consulta
-* Descrição: O software apresentará ao usuário um formulário que solicitará a seleção de paciente (responsável ou dependentes), local (limitado a cidades), especialidade médica (ortopedia, odontologia e etc) e horário de início previsto (delimitado por horas - 00:00 a 23:00)
-* Classificação: Funcional
-* Referência: RdN04, RdN08; HdU04
-* * Critérios de aceite GHERKIN: 
-* * A) Cenário: Clicar em uma data sem marcação do sistema
-* *    Dado que estou navegando na interface de calendário e encontro a data para a qual desejo marcar minha consulta
-* *    Quando seleciono a data será apresentado um formulário solicitando a seleção de: paciente, local, especialidade e data
-* *    E ao clicar "Marcar consulta"
-* *    Então o formulário ficará oculto e será retornada uma mensagem de sucesso no cadastro de determinada consulta
-* * B) Cenário: Clicar em uma data com marcação do sistema
-* *    Dado que finalizei o formulário, mas notei que alguma das informações estava incorreta
-* *    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
-* *    E ao clicar "Editar consulta"
-* *    Então o formulário deve permitir a edição dos campos mantendo os dados previamente inseridos.
+## Critérios de Aceite (Gherkin)
 
-***
-RF06 - Visualizar e desmarcar consulta marcada
-* Descrição: O software demarcará com tonalidade diferente do padrão as datas para as quais já existem consultas marcadas e ao selecionar nestas, serão apresentadas as informações para a mesma, além dos seguintes botões "Editar Consulta" e "Desmarcar Consulta"
-* Classificação: Funcional
-* Referência: RdN07; HdU05
-* * Critérios de aceite GHERKIN: 
-* * A) Cenário: Clicar em uma data com marcação do sistema
-* *    Dado que preciso desmarcar uma consulta por motivos de força maior
-* *    Quando seleciono a data serão apresentadas as informações da consulta previamente marcada
-* *    E ao clicar "Desmarcar Consulta"
-* *    Então as informações daquela data serão apagadas e a demarcação da determinada data voltará ao padrão
+### Cenário A: Cadastrar um dependente com sucesso
 
-***
-RNF01 - Acessibilidade
-* Descrição: Será pensado pelo sistema algumas normas básicas de acessibilidade como o uso da padronização (WCAG) para contraste entre o texto e o fundo.
-* Classificação: Não Funcional
-* Referência: RdN05; HdU03
+**Dado que** já criei meu usuário principal (responsável)  
+**Quando** seleciono a opção de adicionar dependente e preencho os campos nome (apenas letras) e CPF válido  
+**E** clico em "Salvar Perfil"  
+**Então** o perfil do dependente deve aparecer na lista de seleção de pacientes.
+
+### Cenário B: Cadastrar um dependente com falha
+
+**Dado que** já criei meu usuário principal (responsável)  
+**Quando** seleciono a opção de adicionar dependente e deixo de preencher algum dos campos obrigatórios (nome ou CPF válido)  
+**E** clico em "Salvar Perfil"  
+**Então** o perfil não deve aparecer na lista de seleção de pacientes  
+**E** devo receber uma mensagem informando o erro.
+
+---
+
+# RF02 - Segurança e Autenticação
+
+**Descrição:** O sistema deve solicitar CPF, senha e PIN para autenticação do usuário.
+
+**Classificação:** Funcional
+
+**Referência:** RdN03; HdU02
+
+## Critérios de Aceite (Gherkin)
+
+### Cenário A: Acessar conta com sucesso
+
+**Dado que** possuo uma conta cadastrada  
+**Quando** preencho corretamente os campos CPF, senha e PIN  
+**E** clico em "Acessar"  
+**Então** devo ser redirecionado para a tela principal da aplicação.
+
+### Cenário B: Acessar conta com falha
+
+**Dado que** possuo uma conta cadastrada  
+**Quando** preencho incorretamente os campos CPF, senha ou PIN, ou deixo algum deles em branco  
+**E** clico em "Acessar"  
+**Então** devo ser impedido de acessar o sistema  
+**E** devo receber a mensagem: "CPF, senha ou PIN incorretos".
+
+---
+
+# RF03 - Calendário e Tela Principal
+
+**Descrição:** O sistema deve apresentar uma interface principal contendo um calendário para gerenciamento de consultas.
+
+**Classificação:** Funcional
+
+**Referência:** RdN05; HdU03
+
+## Critérios de Aceite (Gherkin)
+
+### Cenário A: Visualizar calendário sem consultas agendadas
+
+**Dado que** concluí a autenticação ou criação de conta  
+**Quando** acesso a tela principal e seleciono uma data sem marcações  
+**Então** deve ser exibido um formulário para cadastro de consulta naquela data.
+
+### Cenário B: Visualizar calendário com consultas agendadas
+
+**Dado que** concluí a autenticação ou criação de conta  
+**Quando** acesso a tela principal e seleciono uma data marcada no calendário  
+**Então** devem ser exibidas as informações da consulta cadastrada para aquela data.
+
+---
+
+# RF04 - Ferramenta de Zoom
+
+**Descrição:** O sistema deve disponibilizar uma ferramenta de zoom acessível por meio de um ícone de lupa localizado no canto inferior direito da tela.
+
+**Classificação:** Funcional
+
+**Referência:** RdN05; HdU03
+
+## Critérios de Aceite (Gherkin)
+
+### Cenário A: Exibir controles de zoom
+
+**Dado que** estou navegando pela interface do sistema  
+**Quando** clico no ícone da lupa  
+**Então** deve ser exibida uma interface contendo os botões "+" e "-" para aumentar ou reduzir o zoom da tela.
+
+### Cenário B: Ocultar controles de zoom
+
+**Dado que** os controles de zoom estão visíveis  
+**Quando** clico novamente no ícone da lupa  
+**Então** a interface de zoom deve ser ocultada.
+
+---
+
+# RF05 - Formulário de Agendamento de Consulta
+
+**Descrição:** O sistema deve apresentar um formulário para agendamento de consultas contendo os campos paciente, local, especialidade médica e horário.
+
+**Classificação:** Funcional
+
+**Referência:** RdN04; RdN08; HdU04
+
+## Critérios de Aceite (Gherkin)
+
+### Cenário A: Agendar uma consulta
+
+**Dado que** estou navegando pelo calendário  
+**Quando** seleciono uma data disponível  
+**Então** deve ser exibido um formulário contendo os campos paciente, local, especialidade e horário  
+**E** ao clicar em "Marcar Consulta"  
+**Então** a consulta deve ser cadastrada com sucesso  
+**E** uma mensagem de confirmação deve ser apresentada.
+
+### Cenário B: Editar uma consulta agendada
+
+**Dado que** existe uma consulta cadastrada em determinada data  
+**Quando** seleciono essa data  
+**E** clico em "Editar Consulta"  
+**Então** o formulário deve ser exibido com os dados previamente preenchidos  
+**E** deve permitir a alteração das informações.
+
+---
+
+# RF06 - Visualizar e Desmarcar Consulta
+
+**Descrição:** O sistema deve destacar visualmente as datas que possuem consultas agendadas e permitir sua visualização, edição ou remoção.
+
+**Classificação:** Funcional
+
+**Referência:** RdN07; HdU05
+
+## Critérios de Aceite (Gherkin)
+
+### Cenário A: Desmarcar uma consulta
+
+**Dado que** existe uma consulta agendada  
+**Quando** seleciono a data correspondente  
+**E** clico em "Desmarcar Consulta"  
+**Então** os dados da consulta devem ser removidos  
+**E** a data deve voltar à aparência padrão do calendário.
+
+---
+
+# RNF01 - Acessibilidade
+
+**Descrição:** O sistema deve seguir diretrizes básicas de acessibilidade, incluindo as recomendações da WCAG para contraste entre texto e fundo.
+
+**Classificação:** Não Funcional
+
+**Referência:** RdN05; HdU03
